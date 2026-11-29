@@ -1,4 +1,253 @@
 - commits:
+    - subject: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+      hash: b5859ee4eb6ce83bb9fa4a2dd83b51f84ed86650
+      body: Update layers/meta-balena
+      footer:
+        Changelog-entry: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+        changelog-entry: Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: "hostapp-update-hooks: replace rollback identification with variable"
+              hash: d41bfb05723f6dd883b61a5d1b0583fbc20b63a8
+              body: >
+                The secure boot hook read the rollback-health ActiveState to
+                detect
+
+                a rollback. The unit reads activating during a rollback and
+                always active
+
+                after a commit.
+
+
+                Such guard lets a rollback queue a dbx update and skips the db
+                append on a
+
+                second HUP in the same boot bricking the device.
+
+
+                rollback-health now sets `ROLLBACK=1` when it runs the old
+                hooks. The
+
+                hook defaults to the forward path and logs the decision.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+            - subject: "tests: hup: capture hostapp-update stderr in the log"
+              hash: 8ae8c4e2de48edc2eae7d710f9c617cac2fea8d6
+              body: >
+                hostapp-update logs to stderr and leviathan returns stdout only,
+                so
+
+                the archived `hup.log` has always been empty.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Alex Gonzalez <alexg@balena.io>
+                signed-off-by: Alex Gonzalez <alexg@balena.io>
+              author: Alex Gonzalez
+              nested: []
+          version: meta-balena-9.1.5
+          title: ""
+          date: 2026-11-28T19:37:58.248Z
+        - commits:
+            - subject: "balena-image-initramfs: Double the size of the initramfs"
+              hash: 073f02e8b569cae6d060bcc1ba59c5ba6e260f9d
+              body: >
+                We now have more than doubled the boot partition size, from 40
+                MiB to 100 MiB,
+
+                so we can follow suite and increase the default initramfs size.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Florin Sarbu <florin@balena.io>
+                signed-off-by: Florin Sarbu <florin@balena.io>
+              author: Florin Sarbu
+              nested: []
+          version: meta-balena-9.1.4
+          title: ""
+          date: 2026-11-28T04:59:07.226Z
+        - commits:
+            - subject: "tests: cloud: wait for supervisor to be stable"
+              hash: c42eda5e186f2b80762f284e66eaa52e1b5c0c91
+              body: >
+                Wait for supervisor to be stable before proceeding during tests
+                to avoid races
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Ryan Cooke <ryan@balena.io>
+                signed-off-by: Ryan Cooke <ryan@balena.io>
+              author: Ryan Cooke
+              nested: []
+          version: meta-balena-9.1.3
+          title: ""
+          date: 2026-11-27T17:36:34.718Z
+        - commits:
+            - subject: "tests: chrony: Check sync status via chronyc instead of timedatectl"
+              hash: d54bedfff5b30f1769c6c8c6c1f683d4bec785b4
+              body: >
+                The timedatectl binary queries the hardware RTC and aborts with
+
+                "Failed to read RTC: Invalid argument" on boards with an
+                uninitialized
+
+                or faulty RTC crystal (e.g. MCP7941x with a stopped oscillator),
+                even
+
+                when chronyd has already synchronized the system clock.
+
+
+                Query "chronyc tracking" directly for a "Normal" leap status and
+                remove
+
+                the redundant second command invocation after waitUntil.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: Florin Sarbu <florin@balena.io>
+                signed-off-by: Florin Sarbu <florin@balena.io>
+              author: Florin Sarbu
+              nested: []
+          version: meta-balena-9.1.2
+          title: ""
+          date: 2026-11-25T20:19:10.842Z
+        - commits:
+            - subject: "tests/os: Detach recover-sshd-socket connections from the SSH session"
+              hash: 83dd5d90b1d6d34de430d045d6c36360df551bf0
+              body: >
+                The sleep feeding each connection kept the session's stderr
+                open, so
+
+                the command returned 10 seconds late. Redirect the whole
+                pipeline.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: guille-vega <guillermo.vega@balena.io>
+                signed-off-by: guille-vega <guillermo.vega@balena.io>
+              author: guille-vega
+              nested: []
+            - subject: "tests/cloud: Restart the os-config timer instead of changing the
+                clock"
+              hash: e4dcb19504440eba39fbd2b9af992e22c502268a
+              body: >
+                Moving the clock made OpenVPN reconnect, so the command's result
+                was
+
+                lost and the jump was retried. Restarting the timer also draws a
+                new
+
+                random delay. Also compare with the trigger before the first
+                restart.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: guille-vega <guillermo.vega@balena.io>
+                signed-off-by: guille-vega <guillermo.vega@balena.io>
+              author: guille-vega
+              nested: []
+            - subject: "tests/os: Detach the safe-reboot lock holder from the SSH session"
+              hash: c9df4cd85c630f84466a68ce289d91bae277c284
+              body: >
+                The background lock holder kept the session's output open, so
+                with SSH
+
+                keepalives the command never returned. The trailing &
+                backgrounds the
+
+                whole list, so redirect all of it.
+              footer:
+                Change-type: patch
+                change-type: patch
+                Signed-off-by: guille-vega <guillermo.vega@balena.io>
+                signed-off-by: guille-vega <guillermo.vega@balena.io>
+              author: guille-vega
+              nested: []
+            - subject: Update tests/leviathan digest to e50cc2b
+              hash: fd8bfeb678798f934dd7978407b61f932c9d7d28
+              body: Update tests/leviathan
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested:
+                - commits:
+                    - subject: "core: worker: Keep the DUT port forwards alive"
+                      hash: c794dfc25e5b78a31d258b206a45e4bdc19ab7c4
+                      body: >
+                        The SSH port forwards to the supervisor, SSH and engine
+                        ports of the DUT
+
+                        are opened once and used for the whole suite, but they
+                        send no
+
+                        keepalives. If anything on the path to the worker closes
+                        idle
+
+                        connections, a forward is closed while a test waits, for
+                        example during
+
+                        a reboot or a hostapp update, and nothing opens it
+                        again, so every later
+
+                        command fails until the test times out.
+
+
+                        Send a keepalive every 15 seconds, and give up after 3
+                        missed replies.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: guille-vega <guillermo.vega@balena.io>
+                        signed-off-by: guille-vega <guillermo.vega@balena.io>
+                      author: guille-vega
+                      nested: []
+                    - subject: "core: utils: Keep SSH sessions through the proxy alive"
+                      hash: 4478147b596bf7690cd895e3a9a52288dd2ce175
+                      body: >
+                        The balenaCloud SSH proxy now closes sessions that are
+                        idle for 30
+
+                        seconds, since the idle timeout it was configured with
+                        is applied (see
+
+                        https://github.com/balena-io/sshproxy/pull/352).
+                        executeCommandOverSSH()
+
+                        sent a keepalive every 50 minutes (10000 * 60 * 5 ms,
+                        not the 5 minutes
+
+                        the comment said), so a command that prints nothing for
+                        30 seconds, such
+
+                        as a long wait on the DUT, is now disconnected before it
+                        finishes.
+
+
+                        Send a keepalive every 10 seconds instead.
+                      footer:
+                        Change-type: patch
+                        change-type: patch
+                        Signed-off-by: guille-vega <guillermo.vega@balena.io>
+                        signed-off-by: guille-vega <guillermo.vega@balena.io>
+                      author: guille-vega
+                      nested: []
+                  version: leviathan-2.36.135
+                  title: ""
+                  date: 2026-11-13T13:41:13.265Z
+          version: meta-balena-9.1.1
+          title: ""
+          date: 2026-11-18T07:16:21.686Z
+  version: 9.1.5
+  title: ""
+  date: 2026-11-29T02:07:35.007Z
+- commits:
     - subject: Update balena-yocto-scripts to 6fb8bd255436e8e4d330e78bbce67fd08363558b
       hash: eda2ca5ce1ab58b5b3c09bc01980bf6e8bccb27e
       body: Update balena-yocto-scripts

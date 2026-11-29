@@ -1,6 +1,57 @@
 Change log
 -----------
 
+# v9.1.5
+## (2026-11-29)
+
+
+<details>
+<summary> Update layers/meta-balena to baaf9a52f161a1a541f53d3b536ceed63169a072 [balena-renovate[bot]] </summary>
+
+> ## meta-balena-9.1.5
+> ### (2026-11-28)
+> 
+> * hostapp-update-hooks: replace rollback identification with variable [Alex Gonzalez]
+> * tests: hup: capture hostapp-update stderr in the log [Alex Gonzalez]
+> 
+> ## meta-balena-9.1.4
+> ### (2026-11-28)
+> 
+> * balena-image-initramfs: Double the size of the initramfs [Florin Sarbu]
+> 
+> ## meta-balena-9.1.3
+> ### (2026-11-27)
+> 
+> * tests: cloud: wait for supervisor to be stable [Ryan Cooke]
+> 
+> ## meta-balena-9.1.2
+> ### (2026-11-25)
+> 
+> * tests: chrony: Check sync status via chronyc instead of timedatectl [Florin Sarbu]
+> 
+> ## meta-balena-9.1.1
+> ### (2026-11-18)
+> 
+> * tests/os: Detach recover-sshd-socket connections from the SSH session [guille-vega]
+> * tests/cloud: Restart the os-config timer instead of changing the clock [guille-vega]
+> * tests/os: Detach the safe-reboot lock holder from the SSH session [guille-vega]
+> 
+> <details>
+> <summary> Update tests/leviathan digest to e50cc2b [balena-renovate[bot]] </summary>
+> 
+>> ### leviathan-2.36.135
+>> #### (2026-11-13)
+>> 
+>> * core: worker: Keep the DUT port forwards alive [guille-vega]
+>> * core: utils: Keep SSH sessions through the proxy alive [guille-vega]
+>> 
+> 
+> </details>
+> 
+> 
+
+</details>
+
 # v9.1.0+rev3
 ## (2026-11-26)
 
