@@ -1,6 +1,3 @@
-IMAGE_FSTYPES:append:beaglebone = " balenaos-img balenaos-img.bmap"
-IMAGE_FSTYPES:append:beagleboard-xm = " balenaos-img"
-
 # Customize balenaos-img
 BALENA_BOOT_PARTITION_FILES:beaglebone = " \
     MLO: \
@@ -8,22 +5,11 @@ BALENA_BOOT_PARTITION_FILES:beaglebone = " \
     "
 
 BALENA_BOOT_PARTITION_FILES:beaglebone-ai64 = " \
-    sysfw-j721e-gp-evm.itb: \
-    sysfw-j721e_sr1_1-hs-evm.itb: \
-    sysfw-j721e_sr2-hs-fs-evm.itb: \
-    sysfw.itb: \
-    tiboot3-j721e-gp-evm.bin: \
-    tiboot3-j721e_sr1_1-hs-evm.bin: \
-    tiboot3-j721e_sr2-hs-fs-evm.bin: \
-    tiboot3.bin: \
+    ${TOPDIR}/tmp-k3r5/deploy/images/${MACHINE}/sysfw.itb:/sysfw.itb \
+    ${TOPDIR}/tmp-k3r5/deploy/images/${MACHINE}/tiboot3.bin:/tiboot3.bin \
     tispl.bin: \
     u-boot.img: \
     "
-BALENA_BOOT_PARTITION_FILES:beagleboard-xm = " \
-    MLO: \
-    u-boot.img: \
-"
-
 # Beaglebone expects the kernel and dtbs on rootfs
 IMAGE_INSTALL:append = " kernel-image-initramfs kernel-devicetree wlconf"
 
