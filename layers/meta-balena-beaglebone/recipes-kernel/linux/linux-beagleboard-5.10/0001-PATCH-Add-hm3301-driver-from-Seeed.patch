@@ -8,6 +8,7 @@ https://github.com/Seeed-Studio/seeed-linux-dtoverlays/tree/master/modules/hm330
 
 This is a rework of https://github.com/beagleboard/linux/commit/088f108918111b2bd4c210a80ff5f21b7ede8bf7 since this patch is not present in 5.10.162-ti-r59
 
+Upstream-Status: Inappropriate [configuration]
 Signed-off-by: Florin Sarbu <florin@balena.io>
 ---
  drivers/iio/chemical/Kconfig  |   8 +

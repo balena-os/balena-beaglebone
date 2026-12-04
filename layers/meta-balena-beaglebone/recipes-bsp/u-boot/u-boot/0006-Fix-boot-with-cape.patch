@@ -13,7 +13,7 @@ enable_uboot_overlays is not set, to avoid booting
 in recovery mode.
 
 Signed-off-by: Alexandru Costache <alexandru@balena.io>
-Upstream-status: Inappropriate [configuration]
+Upstream-Status: Inappropriate [configuration]
 ---
  include/configs/ti_armv7_common.h | 3 +++
  include/environment/ti/mmc.h      | 8 ++++----

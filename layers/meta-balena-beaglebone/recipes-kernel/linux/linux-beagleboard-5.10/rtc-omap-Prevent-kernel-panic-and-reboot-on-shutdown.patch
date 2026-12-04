@@ -14,7 +14,7 @@ be no kernel panic.
 
 Keep the system idle in this case.
 
-Upstream-status: Inappropriate [configuration]
+Upstream-Status: Inappropriate [configuration]
 Signed-off-by: Alexandru Costache <alexandru@balena.io>
 ---
  drivers/rtc/rtc-omap.c | 10 ++++++++++

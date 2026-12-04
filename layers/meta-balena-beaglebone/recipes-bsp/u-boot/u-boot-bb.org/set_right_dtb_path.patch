@@ -1,6 +1,6 @@
 Fix path to dtb.
 
-Upstream-status: Inappropriate [configuration]
+Upstream-Status: Inappropriate [configuration]
 Signed-off-by: Lisandro Pérez Meyer <lpmeyer@ics.com>
 Index: git/board/ti/j721e/j721e.env
 ===================================================================

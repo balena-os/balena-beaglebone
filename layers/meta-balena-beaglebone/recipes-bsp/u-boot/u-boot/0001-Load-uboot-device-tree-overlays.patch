@@ -6,7 +6,7 @@ Subject: [PATCH] Load uboot device tree overlays
 Set u-boot to load device tree overlays from "/boot/overlays" folder
 of the root partition
 
-Upstream-status: Inappropriate [configuration]
+Upstream-Status: Inappropriate [configuration]
 Signed-off-by: Sebastian Panceac <sebastian@balena.io>
 ---
  board/ti/am335x/board.c           | 50 ++++++++---------

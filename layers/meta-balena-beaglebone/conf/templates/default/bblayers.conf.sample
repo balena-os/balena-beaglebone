@@ -8,15 +8,16 @@ BBFILES ?= ""
 BBLAYERS ?= " \
     ${TOPDIR}/../layers/meta-balena/meta-balena-rust \
     ${TOPDIR}/../layers/meta-balena/meta-balena-common \
-    ${TOPDIR}/../layers/meta-balena/meta-balena-kirkstone \
+    ${TOPDIR}/../layers/meta-balena/meta-balena-wrynose \
     ${TOPDIR}/../layers/meta-balena-beaglebone \
-    ${TOPDIR}/../layers/poky/meta \
-    ${TOPDIR}/../layers/poky/meta-poky \
+    ${TOPDIR}/../layers/openembedded-core/meta \
+    ${TOPDIR}/../layers/meta-yocto/meta-poky \
     ${TOPDIR}/../layers/meta-openembedded/meta-oe \
     ${TOPDIR}/../layers/meta-openembedded/meta-filesystems \
     ${TOPDIR}/../layers/meta-openembedded/meta-networking \
     ${TOPDIR}/../layers/meta-openembedded/meta-python \
     ${TOPDIR}/../layers/meta-openembedded/meta-perl \
+    ${TOPDIR}/../layers/meta-ti/meta-beagle \
     ${TOPDIR}/../layers/meta-ti/meta-ti-bsp \
     ${TOPDIR}/../layers/meta-ti/meta-ti-extras \
     ${TOPDIR}/../layers/meta-arm/meta-arm \

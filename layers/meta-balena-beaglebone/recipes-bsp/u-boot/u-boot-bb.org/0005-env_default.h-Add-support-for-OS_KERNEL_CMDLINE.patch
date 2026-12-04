@@ -3,7 +3,7 @@ Add support for OS kernel line
 - Load the proper partitions.
 - Call mmcboot instead of mmc_boot.
 
-Upstream-status: Inappropriate [configuration]
+Upstream-Status: Inappropriate [configuration]
 Signed-off-by: Lisandro Pérez Meyer <lpmeyer@ics.com>
 
 Index: git/include/environment/ti/mmc.env
