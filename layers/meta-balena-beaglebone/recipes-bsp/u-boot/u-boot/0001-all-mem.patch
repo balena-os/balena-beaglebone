@@ -16,7 +16,7 @@ a BeagleboardXM with 512MB RAM.
 This patch is a workaround for this bug in the mainline u-boot
 where it forces the board type to BeagleboardXM.
 
-Upstream-status: Pending
+Upstream-Status: Pending
 Signed-off-by: Sebastian Panceac <sebastian@balena.io>
 ---
  board/ti/beagle/beagle.c | 2 +-

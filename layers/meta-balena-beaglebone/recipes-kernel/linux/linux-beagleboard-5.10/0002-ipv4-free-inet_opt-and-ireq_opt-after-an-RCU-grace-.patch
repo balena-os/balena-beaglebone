@@ -54,6 +54,8 @@ Reviewed-by: Kuniyuki Iwashima <kuniyu@google.com>
 Link: https://patch.msgid.link/20261001221253.2964024-1-edumazet@kernel.org
 Signed-off-by: Jakub Kicinski <kuba@kernel.org>
 Signed-off-by: Greg Kroah-Hartman <gregkh@linuxfoundation.org>
+
+Upstream-Status: Backport
 ---
  net/ipv4/af_inet.c  | 2 +-
  net/ipv4/tcp_ipv4.c | 2 +-

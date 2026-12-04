@@ -1,6 +1,6 @@
 SUMMARY = "Udev rule to create ttyO* -> ttyS* symlinks on Beagle* boards"
 
-LICENSE="Apache-2.0"
+LICENSE = "Apache-2.0"
 LIC_FILES_CHKSUM = "file://${BALENA_COREBASE}/COPYING.Apache-2.0;md5=89aea4e17d99a7cacdbeed46a0096b10"
 
 DESCRIPTION = "Udev rule to create ttyO* -> ttyS* symlinks on Beagle* boards"

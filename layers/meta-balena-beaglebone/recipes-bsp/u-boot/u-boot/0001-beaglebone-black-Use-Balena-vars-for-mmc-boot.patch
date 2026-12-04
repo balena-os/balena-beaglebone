@@ -6,7 +6,7 @@ Subject: [PATCH] beaglebone-black: Use Balena vars for mmc boot
 Set up rest of necessary environment variables
 accordingly to enable booting Balena OS from SD/EMMC.
 
-Upstream-status: Inappropriate [configuration]
+Upstream-Status: Inappropriate [configuration]
 Signed-off-by: Alexandru Costache <alexandru@balena.io>
 ---
  include/configs/am335x_evm.h | 5 +++--

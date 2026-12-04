@@ -6,7 +6,7 @@ Subject: [PATCH] Set pinmux to GPIOs and enable VAUX3 regulator
 Set pinmux to gpio for pins GPIO99, GPIO101, GPIO102 and GPIO103
 and enable VAUX3 regulator
 
-Upstream-status: Inappropriate [configuration]
+Upstream-Status: Inappropriate [configuration]
 Signed-off-by: Sebastian Panceac <sebastian@balena.io>
 ---
  arch/arm/boot/dts/omap3-beagle-xm.dts | 15 +++++++++++++++

@@ -1,7 +1,7 @@
 [submodule "layers/meta-openembedded"]
 	path = layers/meta-openembedded
 	url = https://github.com/openembedded/meta-openembedded.git
-	branch = kirkstone
+	branch = wrynose
 [submodule "layers/meta-balena"]
 	path = layers/meta-balena
 	url = https://github.com/balena-os/meta-balena.git
@@ -9,11 +9,7 @@
 [submodule "layers/meta-ti"]
 	path = layers/meta-ti
 	url = https://git.yoctoproject.org/meta-ti
-	branch = kirkstone
-[submodule "layers/poky"]
-	path = layers/poky
-	url = https://github.com/balena-os/poky
-	branch = kirkstone
+	branch = wrynose
 [submodule "balena-yocto-scripts"]
 	path = balena-yocto-scripts
 	url = https://github.com/balena-os/balena-yocto-scripts.git
@@ -21,7 +17,7 @@
 [submodule "layers/meta-arm"]
 	path = layers/meta-arm
 	url = https://git.yoctoproject.org/meta-arm
-	branch = kirkstone
+	branch = wrynose
 [submodule "contracts"]
 	path = contracts
 	url = https://github.com/balena-io/contracts.git
@@ -29,4 +25,16 @@
 [submodule "layers/meta-cyclonedx"]
 	path = layers/meta-cyclonedx
 	url = https://github.com/balena-os/meta-cyclonedx
-	branch = kirkstone
+	branch = main
+[submodule "layers/bitbake"]
+	path = layers/bitbake
+	url = https://git.openembedded.org/bitbake
+	branch = 2.18
+[submodule "layers/openembedded-core"]
+	path = layers/openembedded-core
+	url = https://github.com/openembedded/openembedded-core
+	branch = wrynose
+[submodule "layers/meta-yocto"]
+	path = layers/meta-yocto
+	url = https://git.yoctoproject.org/meta-yocto
+	branch = wrynose

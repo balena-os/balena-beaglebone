@@ -5,6 +5,7 @@ Subject: [PATCH 2/3] U-Boot-BeagleBone-Cape-Manager
 
 Taken from: https://github.com/RobertCNelson/Bootloader-Builder/tree/master/patches/v2019.04
 
+Upstream-Status: Backport
 Signed-off-by: Robert Nelson <robertcnelson@gmail.com>
 Signed-off-by: Alexandru Costache <alexandru@balena.io>
 ---
