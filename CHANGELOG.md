@@ -1,6 +1,61 @@
 Change log
 -----------
 
+# v9.1.6+rev1
+## (2026-12-04)
+
+
+<details>
+<summary> Update balena-yocto-scripts to 763a402476ad3c66628e43c4982a30a39ce7a8aa [balena-renovate[bot]] </summary>
+
+> ## balena-yocto-scripts-1.44.10
+> ### (2026-12-03)
+> 
+> * Update @balena/contrato to ^0.18.5 [guille-vega]
+> 
+> ## balena-yocto-scripts-1.44.9
+> ### (2026-12-02)
+> 
+> * Update balena-io/balena-cli to v25.3.1 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.8
+> ### (2026-12-02)
+> 
+> * Update fs-extra to v11 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.7
+> ### (2026-12-02)
+> 
+> * Update balena-io/balena-cli to v25.2.46 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.6
+> ### (Invalid date)
+> 
+> * Update @balena/contrato to ^0.18.0 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.5
+> ### (2026-11-27)
+> 
+> * Change CLI channel to os-profiles-with-runtimes [Kyle Harding]
+> 
+> ## balena-yocto-scripts-1.44.4
+> ### (2026-11-27)
+> 
+> * Update ubuntu:22.04 Docker digest to b000e69 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.3
+> ### (2026-11-27)
+> 
+> * Update coffee-script to ~1.12.0 [balena-renovate[bot]]
+> 
+> ## balena-yocto-scripts-1.44.2
+> ### (2026-11-26)
+> 
+> * Update balena-io/balena-cli to v25.2.44 [balena-renovate[bot]]
+> 
+
+</details>
+
 # v9.1.6
 ## (2026-11-29)
 
