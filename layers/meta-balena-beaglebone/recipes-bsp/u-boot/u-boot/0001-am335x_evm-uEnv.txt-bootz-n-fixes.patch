@@ -4,6 +4,8 @@ Date: Mon, 24 Aug 2020 13:02:44 -0500
 Subject: [PATCH 1/3] am335x_evm-uEnv.txt-bootz-n-fixes
 
 Patch taken from: https://github.com/RobertCNelson/Bootloader-Builder/tree/master/patches/v2019.04
+
+Upstream-Status: Backport
 Signed-off-by: Robert Nelson <robertcnelson@gmail.com>
 Signed-off-by: Alexandru Costache <alexandru@balena.io>
 ---

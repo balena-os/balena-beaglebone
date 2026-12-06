@@ -1,6 +1,6 @@
 Integrate with BalenaOS.
 
-Upstream-status: Inappropriate [configuration]
+Upstream-Status: Inappropriate [configuration]
 Signed-off-by: Lisandro Pérez Meyer <lpmeyer@ics.com>
 Index: git/include/config_distro_bootcmd.h
 ===================================================================

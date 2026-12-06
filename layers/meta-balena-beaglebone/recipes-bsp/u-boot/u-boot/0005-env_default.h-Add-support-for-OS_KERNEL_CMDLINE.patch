@@ -6,7 +6,7 @@ Subject: [PATCH] env_default.h: Add support for OS_KERNEL_CMDLINE
 The uboot integration runs set_os_cmdline which sets os_cmdline. Use
 this to pass the cmdline to uboot.
 
-Upstream-status: Inappropriate [Configuration]
+Upstream-Status: Inappropriate [Configuration]
 Signed-off-by: Andrei Gherzan <andrei@balena.io>
 ---
  include/environment/ti/mmc.h | 26 +++++++++++++-------------
