@@ -1,6 +1,11 @@
 Change log
 -----------
 
+# v9.3.3+rev2
+## (2026-12-09)
+
+* Update flowzonify to 0.4.23 [balena-renovate[bot]]
+
 # v9.3.3+rev1
 ## (2026-12-08)
 

@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update flowzonify to 0.4.23
+      hash: 3ccca3ed18c1d82e8733af20bb090d7640a6405f
+      body: Update flowzonify
+      footer:
+        Changelog-entry: Update flowzonify to 0.4.23
+        changelog-entry: Update flowzonify to 0.4.23
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.3.3+rev2
+  title: ""
+  date: 2026-12-09T01:38:35.811Z
+- commits:
     - subject: "workflows: enable workflow call trigger"
       hash: 12b1745d45cd0621e31efcaa741d36ba5ab944ce
       body: ""
