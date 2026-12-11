@@ -1,6 +1,3 @@
-IMAGE_FSTYPES:append:beaglebone = " balenaos-img balenaos-img.bmap"
-IMAGE_FSTYPES:append:beagleboard-xm = " balenaos-img"
-
 # Customize balenaos-img
 BALENA_BOOT_PARTITION_FILES:beaglebone = " \
     MLO: \

@@ -3,7 +3,7 @@ include balena-image.inc
 # This might be probably removed or reduced once the kernel gets compressed.
 IMAGE_ROOTFS_SIZE:beaglebone-ai64 = "733184"
 
-IMAGE_INSTALL:append:beaglebone = " bb-org-overlays fix-mmc-bbb bb-wl18xx-bluetooth bb-wl18xx-wlan0"
+IMAGE_INSTALL:append:beaglebone = " beagleboard-devicetrees fix-mmc-bbb bb-wl18xx-bluetooth bb-wl18xx-wlan0"
 IMAGE_INSTALL:append:beaglebone-ai64 = " mmc-utils vxd-dec-fw"
 
 BALENA_BOOT_SIZE:beaglebone-ai64 = "40960"

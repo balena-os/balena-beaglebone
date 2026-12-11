@@ -16,11 +16,11 @@ FILES:${PN} += "/lib/firmware/ti-connectivity/TIInit_11.8.32.bts"
 
 do_install() {
 	install -d ${D}/usr/bin
-	install -m 0755 ${WORKDIR}/bb-wl18xx-bluetooth ${D}/usr/bin/bb-wl18xx-bluetooth
+	install -m 0755 ${UNPACKDIR}/bb-wl18xx-bluetooth ${D}/usr/bin/bb-wl18xx-bluetooth
 	install -d ${D}${systemd_unitdir}/system
-	install -m 0644 ${WORKDIR}/bb-wl18xx-bluetooth.service ${D}${systemd_unitdir}/system/bb-wl18xx-bluetooth.service
+	install -m 0644 ${UNPACKDIR}/bb-wl18xx-bluetooth.service ${D}${systemd_unitdir}/system/bb-wl18xx-bluetooth.service
 	install -d ${D}/lib/firmware/ti-connectivity
-	install -m 0644 ${WORKDIR}/TIInit_11.8.32.bts ${D}/lib/firmware/ti-connectivity/TIInit_11.8.32.bts
+	install -m 0644 ${UNPACKDIR}/TIInit_11.8.32.bts ${D}/lib/firmware/ti-connectivity/TIInit_11.8.32.bts
 }
 
 SYSTEMD_SERVICE:${PN} = "bb-wl18xx-bluetooth.service"
