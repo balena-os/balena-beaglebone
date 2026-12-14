@@ -1,4 +1,18 @@
 - commits:
+    - subject: "workflows: beaglebone: add test matrix input to test job"
+      hash: e0089e422fd82b9056524c2c4b63ed43f396d8b5
+      body: ""
+      footer:
+        Changelog-entry: "workflows: beaglebone: add test matrix input to test job"
+        changelog-entry: "workflows: beaglebone: add test matrix input to test job"
+        Signed-off-by: Ryan Cooke <ryan@balena.io>
+        signed-off-by: Ryan Cooke <ryan@balena.io>
+      author: Ryan Cooke
+      nested: []
+  version: 9.3.3+rev3
+  title: ""
+  date: 2026-12-14T14:39:25.082Z
+- commits:
     - subject: Update flowzonify to 0.4.23
       hash: 3ccca3ed18c1d82e8733af20bb090d7640a6405f
       body: Update flowzonify

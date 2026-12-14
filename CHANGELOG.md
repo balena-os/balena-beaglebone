@@ -1,6 +1,11 @@
 Change log
 -----------
 
+# v9.3.3+rev3
+## (2026-12-14)
+
+* workflows: beaglebone: add test matrix input to test job [Ryan Cooke]
+
 # v9.3.3+rev2
 ## (2026-12-09)
 
