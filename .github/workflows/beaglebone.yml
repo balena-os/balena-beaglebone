@@ -110,6 +110,7 @@ jobs:
       # Hardcode the device repo in case this workflow is called by another workflow
       device-repo: balena-os/balena-beaglebone
       device-repo-ref: ${{ inputs.device-repo-ref || github.ref }}
+      test_matrix: ${{ needs.get_inputs.outputs.test_matrix }}
       # Allow manual workflow runs to force finalize without checking previous test runs
       force-finalize: ${{ inputs.force-finalize || false }}
       # Default to balena-staging.com for workflow dispatch, but balena-cloud.com for other events
