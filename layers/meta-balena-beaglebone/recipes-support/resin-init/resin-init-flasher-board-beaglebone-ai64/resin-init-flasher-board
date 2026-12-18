@@ -2,26 +2,46 @@
 
 set -e
 
-# Copy required boot files to mmcblk0boot0
-
-if ! id | grep -q root; then
-    echo "must be run as root"
-    exit
+if [ "$(id -u)" -ne 0 ]; then
+    echo "Must be run as root"
+    exit 1
 fi
 
-# We need these commands, else we can't write into mmcblk0boot0.
-mmc bootpart enable 1 2 /dev/mmcblk0
-mmc bootbus set single_backward x1 x8 /dev/mmcblk0
-mmc hwreset enable /dev/mmcblk0 | true
+# Dynamically detect the eMMC boot0 device
+BOOT0_DEV=$(ls /dev/mmcblk*boot0 2>/dev/null | head -n 1)
 
-echo 0 > /sys/block/mmcblk0boot0/force_ro
+if [ -z "${BOOT0_DEV}" ] || [ ! -b "${BOOT0_DEV}" ]; then
+    echo "ERROR: No eMMC boot0 block device found"
+    exit 1
+fi
 
-echo "Clearing mmcblk0boot0..."
-dd if=/dev/zero of=/dev/mmcblk0boot0 count=32 bs=128k
+BOOT0_NAME=$(basename "${BOOT0_DEV}")
+EMMC_DEV="/dev/${BOOT0_NAME%boot0}"
 
-echo "Copying tiboot3.bin..."
-dd if=/mnt/boot/tiboot3.bin of=/dev/mmcblk0boot0 count=3 bs=128k
+echo "Detected eMMC: ${EMMC_DEV} (boot partition: ${BOOT0_DEV})"
+
+if ! command -v mmc >/dev/null 2>&1; then
+    echo "ERROR: 'mmc' (mmc-utils) command not found"
+    exit 1
+fi
+
+if [ ! -f /mnt/boot/tiboot3.bin ]; then
+    echo "ERROR: /mnt/boot/tiboot3.bin not found"
+    exit 1
+fi
+
+# Configure eMMC EXT_CSD boot parameters
+mmc bootpart enable 1 2 "${EMMC_DEV}"
+mmc bootbus set single_backward x1 x8 "${EMMC_DEV}"
+mmc hwreset enable "${EMMC_DEV}" || true
+
+echo 0 > "/sys/block/${BOOT0_NAME}/force_ro"
+
+echo "Clearing ${BOOT0_DEV}..."
+dd if=/dev/zero of="${BOOT0_DEV}" count=32 bs=128k conv=fsync
+
+echo "Writing tiboot3.bin to ${BOOT0_DEV}..."
+dd if=/mnt/boot/tiboot3.bin of="${BOOT0_DEV}" bs=128k conv=fsync
 
 sync
-
-echo 1 > /sys/block/mmcblk0boot0/force_ro
+echo 1 > "/sys/block/${BOOT0_NAME}/force_ro"
