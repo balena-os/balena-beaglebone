@@ -20,7 +20,7 @@ on:
 jobs:
   esr:
     name: Create ESR branch and tag
-    uses: balena-os/github-workflows/.github/workflows/esr.yml@08a88ee3ca2a070d59140fa334be2784f17918e0 # master
+    uses: balena-os/github-workflows/.github/workflows/esr.yml@ed39d5fa46412e4bfee86c0cdedd1ef4e698b377 # master
     secrets: inherit
     with:
       esr-version: ${{ github.event.inputs.esr-version }}
