@@ -1,6 +1,11 @@
 Change log
 -----------
 
+# v9.4.2+rev1
+## (2026-12-21)
+
+* Update balena-os/github-workflows to ed39d5fa46412e4bfee86c0cdedd1ef4e698b377 [balena-renovate[bot]]
+
 # v9.4.2
 ## (2026-12-21)
 
