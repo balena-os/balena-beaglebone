@@ -1,6 +1,64 @@
 Change log
 -----------
 
+# v9.4.2
+## (2026-12-21)
+
+
+<details>
+<summary> Update layers/meta-balena to 109eb330feafd3b0fd378210c059ce7a741b051b [Florin Sarbu] </summary>
+
+> ## meta-balena-9.4.2
+> ### (2026-12-16)
+> 
+> * test/os: Adapt Beaglebone overlay test to new way of loading dtb overlays [Florin Sarbu]
+> 
+> ## meta-balena-9.4.1
+> ### (2026-12-15)
+> 
+> * os-helpers-fs: Fix typo in luks_parts_postmount_assert [Michal Toman]
+> 
+> ## meta-balena-9.4.0
+> ### (2026-12-14)
+> 
+> * balena-audit-extension: add audit OS block [rahul-thakoor]
+> 
+> ## meta-balena-9.3.5
+> ### (2026-12-10)
+> 
+> 
+> <details>
+> <summary> Update balena-supervisor to v20.1.2 [balena-renovate[bot]] </summary>
+> 
+>> ### balena-supervisor-20.1.2
+>> #### (2026-12-10)
+>> 
+>> * Apply request scope to volumes removed by cleanup-volumes [Felipe Lalanne]
+>> 
+>> ### balena-supervisor-20.1.1
+>> #### (2026-12-09)
+>> 
+>> * Remove rslave propagation from ca-certificates feature mounts [Felipe Lalanne]
+>> 
+>> ### balena-supervisor-20.1.0
+>> #### (2026-12-04)
+>> 
+>> * Add io.balena.features.ca-certificates feature label [Felipe Lalanne]
+>> 
+> 
+> </details>
+> 
+> 
+> ## meta-balena-9.3.4
+> ### (2026-12-08)
+> 
+> * os-helpers: safe-reboot: read every override lock form [Alex Gonzalez]
+> 
+
+</details>
+
+* Update to Wrynose [Florin Sarbu]
+
 # v9.3.3+rev3
 ## (2026-12-14)
 
