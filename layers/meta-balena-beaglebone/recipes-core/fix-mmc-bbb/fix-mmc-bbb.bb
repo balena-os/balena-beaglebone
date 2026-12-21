@@ -6,5 +6,5 @@ SRC_URI = "file://fix-mmc-bbb.conf"
 
 do_install() {
 	mkdir -p ${D}${sysconfdir}/sysctl.d
-	install -m 0644 ${WORKDIR}/fix-mmc-bbb.conf ${D}${sysconfdir}/sysctl.d
+	install -m 0644 ${UNPACKDIR}/fix-mmc-bbb.conf ${D}${sysconfdir}/sysctl.d
 }

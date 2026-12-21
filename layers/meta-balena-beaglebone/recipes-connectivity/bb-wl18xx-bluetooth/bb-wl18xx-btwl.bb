@@ -16,11 +16,11 @@ FILES:${PN} += "${nonarch_base_libdir}/firmware/ti-connectivity/TIInit_11.8.32.b
 
 do_install() {
 	install -d ${D}/usr/bin
-	install -m 0755 ${WORKDIR}/bb-wl18xx-btwl ${D}/usr/bin/bb-wl18xx-btwl
+	install -m 0755 ${UNPACKDIR}/bb-wl18xx-btwl ${D}/usr/bin/bb-wl18xx-btwl
 	install -d ${D}${systemd_unitdir}/system
-	install -m 0644 ${WORKDIR}/bb-wl18xx-btwl.service ${D}${systemd_unitdir}/system/bb-wl18xx-btwl.service
+	install -m 0644 ${UNPACKDIR}/bb-wl18xx-btwl.service ${D}${systemd_unitdir}/system/bb-wl18xx-btwl.service
 	install -d ${D}//${nonarch_base_libdir}/firmware/ti-connectivity
-	install -m 0644 ${WORKDIR}/TIInit_11.8.32.bts ${D}//${nonarch_base_libdir}/firmware/ti-connectivity/TIInit_11.8.32.bts
+	install -m 0644 ${UNPACKDIR}/TIInit_11.8.32.bts ${D}//${nonarch_base_libdir}/firmware/ti-connectivity/TIInit_11.8.32.bts
 
 	# These modules need to be loaded in a particular order and
 	# given enoug time to settle, otherwise BT fails to initialize
