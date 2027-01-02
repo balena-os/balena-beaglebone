@@ -5,7 +5,7 @@
 [submodule "layers/meta-balena"]
 	path = layers/meta-balena
 	url = https://github.com/balena-os/meta-balena.git
-	branch = master
+	branch = 9.3.x
 [submodule "layers/meta-ti"]
 	path = layers/meta-ti
 	url = https://git.yoctoproject.org/meta-ti
